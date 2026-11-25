@@ -107,20 +107,11 @@ A chamada a \texttt{Web.Contents} envia a requisição ao \textit{endpoint} \foo
 
 Quando o código recebido é 206, a função chama a si própria para solicitar a página seguinte, acrescentando a resposta atual à lista acumulada. Quando a API não indica a existência de outra página, a função encerra a recursão e devolve a lista com os resultados obtidos. Essa abordagem é compatível com o paradigma funcional do Script M, no qual a repetição pode ser expressa por chamadas recursivas, em vez de estruturas imperativas tradicionais de laço \cite{Functional_Loop}.
 
-A Figura~\ref{fig:implementacao-nova-query} ilustra a criação da consulta que contém a rotina de extração. Após a execução da consulta, a resposta da API é obtida em formato JSON e fica disponível para as etapas de transformação. \textcolor{red}{(Fazer um recorte da parte relevante da figura, porque não dá para ver)}
-
-\begin{figure}[!ht]
-	\centering
-	\caption{Criação de uma nova consulta no Power Query.}
-	\includegraphics[width=1\linewidth]{figuras/Nova_Query.png}
-	\label{fig:implementacao-nova-query}
-\end{figure}
-
 %\clearpage
 
 \section{Transformação e limpeza dos dados}
 
-Após a extração, os registros precisam ser organizados em uma estrutura tabular e tratados para que possam ser utilizados na análise. Essa etapa é realizada com o Power Query, linguagem apresentada na Seção~\ref{cap:relacionados}. As operações aplicadas incluem a combinação das páginas obtidas, a conversão dos registros JSON em colunas, a padronização de valores e a preparação de campos textuais.
+Após a extração, os registros precisam ser organizados em uma estrutura tabular e tratados para que possam ser utilizados na análise. Essa etapa é realizada com o Power Query, linguagem apresentada na Seção~\ref{cap:relacionados}. As operações aplicadas incluem a combinação das páginas obtidas, a conversão dos registros JSON em colunas, a padronização de valores e a preparação de campos textuais. \textcolor{blue}{Os dados utilizados neste relatório se originam da base de dados do TOPdesk da empresa.}
 
 Conforme ilustrado no Código~\ref{cod:CombinacaoTabela}, o primeiro passo consiste em combinar as listas retornadas pela função \texttt{FetchData}. Para isso, utiliza-se \texttt{List.Combine}, que reúne as listas em uma única sequência. Em seguida, \texttt{Table.FromList} converte essa sequência em uma tabela, possibilitando a aplicação das demais operações tabulares. \\
 
@@ -168,7 +159,7 @@ Os objetos retornados pela API possuem campos que, por sua vez, contêm registro
 
 
 Depois da expansão, são realizadas correções para padronizar os nomes dos departamentos, conforme exibido no Código~\ref{cod:Padronizacao}. Como os registros podem apresentar diferenças de grafia, abreviações ou ausência de acentuação, essas variações são substituídas por uma nomenclatura única. A função \texttt{Table.ReplaceValue} permite localizar e substituir valores em uma ou mais colunas, mantendo os demais dados da tabela.\\
-
+\newpage
 \begin{lstlisting}[caption={Trecho de código para padronização dos nomes dos departamentos.}, label = {cod:Padronizacao}]
 	#"Corrigindo Quimica" =
 	Table.ReplaceValue(
@@ -202,6 +193,8 @@ Depois da expansão, são realizadas correções para padronizar os nomes dos de
 
 
 Também foi necessário tratar o conteúdo textual do campo de requisição, como detalhado no Código~\ref{cod:Tratamento}. Parte dos registros continha rótulos e trechos de texto que não agregavam informação à análise e dificultavam a leitura das descrições. Para separar o conteúdo relevante, foram utilizadas funções de manipulação de texto, como \texttt{Text.PositionOf}, que localiza a posição de um caractere ou trecho, e \texttt{Text.Middle}, que extrai uma parte do texto a partir de uma posição determinada. Após a extração, \texttt{Table.ReplaceValue} remove o rótulo textual indesejado e \texttt{Table.RemoveColumns} exclui a coluna auxiliar criada durante o processamento.\\
+
+\newpage
 
 \begin{lstlisting}[caption={Tratamento do campo de requisição.}, label = {cod:Tratamento}]
 	#"Duplicated Column1" =
@@ -242,10 +235,10 @@ Também foi necessário tratar o conteúdo textual do campo de requisição, com
 
 Os códigos anteriores apresentam apenas os trechos relevantes da consulta; etapas intermediárias foram omitidas para facilitar a compreensão. O conjunto dessas operações transforma a estrutura hierárquica recebida da API em uma tabela com campos acessíveis, valores padronizados e conteúdo textual preparado para a análise.
 
-Além da padronização, o tratamento também considera \textcolor{red}{(considerou apenas para esse trabalho ou precisa considerar no geral?)} a proteção de dados pessoais. Para a apresentação dos resultados neste trabalho, nomes de solicitantes e operadores, bem como detalhes que pudessem identificar pessoas ou solicitações específicas, foram mascarados ou omitidos. Essa medida reduz \textcolor{red}{(não impede?)} a exposição de informações pessoais e está alinhada aos cuidados de privacidade considerados no desenvolvimento do relatório.
+Além da padronização, \textcolor{blue}{neste trabalho algumas colunas são omitidas visando} \textcolor{red}{(considerou apenas para esse trabalho ou precisa considerar no geral?)} a proteção de dados pessoais. Para a apresentação dos resultados neste trabalho, nomes de solicitantes e operadores, bem como detalhes que pudessem identificar pessoas ou solicitações específicas, foram mascarados ou omitidos. Essa medida \textcolor{blue}{impede} \textcolor{red}{(não impede?)} a exposição de informações pessoais e está alinhada aos cuidados de privacidade considerados no desenvolvimento do relatório.
 
-A Figura~\ref{fig:implementacao-transformacao} apresenta o Editor do Power Query durante a etapa de transformação \textcolor{red}{(utilizado durante a execução do código 3.5?)} %, enquanto a Figura~\ref{fig:implementacao-carregamento} ilustra o processo de carregamento após a conclusão das consultas. 
-\textcolor{red}{Retirei a Figura 10. É muito simples, irrelevante no processo.}
+A Figura~\ref{fig:implementacao-transformacao} apresenta o Editor do Power Query durante a etapa de transformação, com o resultado da execução \textcolor{blue}{dos trechos de código apresentados anteriormente}.  \textcolor{red}{(utilizado durante a execução do código 3.5?)} %, enquanto a Figura~\ref{fig:implementacao-carregamento} ilustra o processo de carregamento após a conclusão das consultas. 
+\textcolor{red}{Retirei a Figura 10. É muito simples, irrelevante no processo.} \textcolor{blue}{OK}
 
 \begin{figure}[!ht]
 	\centering
@@ -270,7 +263,7 @@ O carregamento utiliza os tipos de dados definidos durante a preparação das co
 
 \section{Modelagem e relacionamento entre tabelas}
 
-Com os dados carregados, é necessário definir como as tabelas se relacionam. Essa configuração permite que filtros e seleções realizados \textcolor{red}{(aplicados?)} em uma visualização sejam propagados para outras tabelas e elementos do relatório, de acordo com as relações estabelecidas no modelo.
+Com os dados carregados, é necessário definir como as tabelas se relacionam. Essa configuração permite que filtros e seleções \textcolor{blue}{aplicados} \textcolor{red}{(aplicados?)} em uma visualização sejam propagados para outras tabelas e elementos do relatório, de acordo com as relações estabelecidas no modelo.
 
 A configuração é realizada na visão de modelo do Power BI, que apresenta as tabelas carregadas e os relacionamentos existentes. A Figura~\ref{fig:implementacao-modelo} mostra a disposição das tabelas e das relações utilizadas no relatório.
 
@@ -291,7 +284,7 @@ Após a preparação e a modelagem dos dados, são definidos os cálculos que pe
 
 \subsection{Tabela de datas}
 
-Para analisar a evolução dos chamados por dia, foi criada uma tabela de datas denominada \texttt{DateTable}. Seu intervalo é determinado pelas datas mínima de criação e máxima de conclusão disponíveis na tabela de chamados. Além da data propriamente dita, são criadas colunas para ano, mês e dia, que permitem agrupar e filtrar os dados em diferentes granularidades. \textcolor{red}{(Citar Código~\ref{cod:DAX} no texto.)}\\
+Para analisar a evolução dos chamados por dia, foi criada uma tabela de datas denominada \texttt{DateTable} conforme o código~\ref{cod:DAX}. Seu intervalo é determinado pelas datas mínima de criação e máxima de conclusão disponíveis na tabela de chamados. Além da data propriamente dita, são criadas colunas para ano, mês e dia, que permitem agrupar e filtrar os dados em diferentes granularidades. \textcolor{red}{(Citar Código~\ref{cod:DAX} no texto.)}\\
 
 \begin{lstlisting} [caption={Criação da tabela de datas com DAX.}, label = {cod:DAX}]
 	DateTable =
@@ -314,7 +307,7 @@ A função \texttt{CALENDAR} gera uma tabela com uma linha para cada data do int
 \subsection{Quantidade de chamados abertos em uma data}
 
 
-Para acompanhar a quantidade de chamados que permanecem abertos em cada dia, foi criada a medida \texttt{OpenTickets}. Seu cálculo considera como abertos os chamados cuja data de criação seja anterior ou igual à data analisada e cuja data de conclusão esteja vazia ou seja posterior ou igual à data analisada.  \textcolor{red}{(Citar Código~\ref{cod:OpenTickets} no texto.)}\\
+Para acompanhar a quantidade de chamados que permanecem abertos em cada dia, foi criada a medida \texttt{OpenTickets}. \textcolor{blue}{Definida pelo código~\ref{cod:OpenTickets}}, seu cálculo considera como abertos os chamados cuja data de criação seja anterior ou igual à data analisada e cuja data de conclusão esteja vazia ou seja posterior ou igual à data analisada.  \textcolor{red}{(Citar Código~\ref{cod:OpenTickets} no texto.)}\\
 
 \begin{lstlisting}[caption={Medida \texttt{OpenTickets}.}, label = {cod:OpenTickets}]
 	OpenTickets =
@@ -338,7 +331,7 @@ A função \texttt{FILTER} percorre a tabela de chamados e mantém os registros 
 
 \subsection{Duração dos chamados e classificação em faixas}
 
-Na página destinada ao acompanhamento dos chamados ativos, é importante conhecer há quanto tempo cada solicitação permanece aberta. Para isso, foi criada a coluna calculada\linebreak   \texttt{totalDurationInDays}, que calcula a diferença, em dias, entre a data de criação e a data de conclusão. Quando o chamado ainda não foi concluído, utiliza-se a data atual como limite final do cálculo. \textcolor{red}{(Citar Código~\ref{cod:DAXDuracao} no texto.)}\\
+Na página destinada ao acompanhamento dos chamados ativos, é importante conhecer há quanto tempo cada solicitação permanece aberta. Para isso, foi criada a coluna calculada\linebreak   \texttt{totalDurationInDays}, com regra definida no código~\ref{cod:DAXDuracao}, que calcula a diferença, em dias, entre a data de criação e a data de conclusão. Quando o chamado ainda não foi concluído, utiliza-se a data atual como limite final do cálculo. \textcolor{red}{(Citar Código~\ref{cod:DAXDuracao} no texto.)}\\
 
 \begin{lstlisting}[caption={Cálculo da duração dos chamados em dias feito em DAX.}, label = {cod:DAXDuracao}]
 	totalDurationInDays =
@@ -352,7 +345,9 @@ Na página destinada ao acompanhamento dos chamados ativos, é importante conhec
 
 A função \texttt{IF} seleciona a expressão a ser executada conforme o resultado de uma condição lógica \cite{DAX_IF}. Nesse caso, \texttt{ISBLANK} verifica se a data de conclusão está vazia. Se estiver, \texttt{DATEDIFF} calcula a diferença entre a data de criação e a data atual; caso contrário, calcula a diferença entre a criação e a conclusão. A função \texttt{DATEDIFF} recebe as datas inicial e final e a unidade de tempo desejada \cite{DAX_ISBLANK} \cite{DAX_DATEDIFF}.
 
-Para construir o histograma, os valores de duração são agrupados em intervalos definidos para a análise. Essa classificação é realizada pela coluna calculada \texttt{durationBin}, que associa cada chamado a uma faixa de dias.  \textcolor{red}{(Citar Código~\ref{cod:DAXClassificacao} no texto.)}\\
+Para construir o histograma, os valores de duração são agrupados em intervalos definidos para a análise. Essa classificação é realizada pela coluna calculada \texttt{durationBin}, definida no código~\ref{cod:DAXClassificacao}, que associa cada chamado a uma faixa de dias.  \textcolor{red}{(Citar Código~\ref{cod:DAXClassificacao} no texto.)}\\
+
+\newpage
 
 \begin{lstlisting}[caption={Código DAX para classificação dos chamados por faixa de duração.}, label = {cod:DAXClassificacao}]
 	durationBin =
@@ -453,7 +448,7 @@ Por fim, os filtros de operador, intervalo de datas e subdepartamento permitem r
 
 \subsection{Página 3: Evolução dos Chamados Abertos por Departamento}
 
-A terceira página permite acompanhar a quantidade de chamados que permanecem abertos ao longo do tempo, com separação por departamento. Sua finalidade é apoiar a identificação de tendências de crescimento ou redução do volume de solicitações e fornecer subsídios para decisões de gestão e discussões sobre níveis de serviço. Um SLA (\textit{Service-Level Agreement}) é um acordo entre um provedor de serviço e um cliente que estabelece o serviço a ser fornecido e o nível de desempenho esperado \cite{SLA_Definition}. \textcolor{red}{(A definição de SLA está sem qualquer link com o texto. Por que ela apareceu?)} A Figura~\ref{fig:implementacao-evolucao-departamento} apresenta a página.
+A terceira página permite acompanhar a quantidade de chamados que permanecem abertos ao longo do tempo, com separação por departamento. Sua finalidade é apoiar a identificação de tendências de crescimento ou redução do volume de solicitações e fornecer subsídios para decisões de gestão e discussões sobre SLA. \textcolor{red}{REMOVER Um SLA (\textit{Service-Level Agreement}) é um acordo entre um provedor de serviço e um cliente que estabelece o serviço a ser fornecido e o nível de desempenho esperado \cite{SLA_Definition}. (A definição de SLA está sem qualquer link com o texto. Por que ela apareceu?)} A Figura~\ref{fig:implementacao-evolucao-departamento} apresenta a página.
 
 \begin{figure}[!ht]
 	\centering
