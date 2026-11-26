@@ -3,7 +3,6 @@
 \babel@toc {brazil}{}\relax 
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
-\contentsline {chapter}{Declaração sobre o uso de Inteligência Artificial}{7}{chapter*.8}%
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
@@ -33,14 +32,14 @@
 \contentsline {section}{\numberline {\textnormal {\textnormal {3}.4}}Carregamento dos dados}{32}{section.3.4}%
 \contentsline {section}{\numberline {\textnormal {\textnormal {3}.5}}Modelagem e relacionamento entre tabelas}{32}{section.3.5}%
 \contentsline {section}{\numberline {\textnormal {\textnormal {3}.6}}Cálculos e métricas analíticas com DAX}{33}{section.3.6}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.1}}Tabela de datas}{34}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.1}}Tabela de datas}{33}{subsection.3.6.1}%
 \contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.2}}Quantidade de chamados abertos em uma data}{34}{subsection.3.6.2}%
 \contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.3}}Duração dos chamados e classificação em faixas}{35}{subsection.3.6.3}%
 \contentsline {section}{\numberline {\textnormal {\textnormal {3}.7}}Construção das visualizações e organização do relatório}{36}{section.3.7}%
 \contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.1}}Página 1: Estatísticas Gerais}{37}{subsection.3.7.1}%
 \contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.2}}Página 2: Chamados Ativos}{38}{subsection.3.7.2}%
 \contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.3}}Página 3: Evolução dos Chamados Abertos por Departamento}{40}{subsection.3.7.3}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.8}}Disponibilização do relatório}{40}{section.3.8}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.8}}Disponibilização do relatório}{41}{section.3.8}%
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
 \contentsline {chapter}{\chapternumberline {\textnormal {4}}\MakeTextUppercase []{Conclusão}}{42}{chapter.4}%
 \vspace {\cftbeforechapterskip }
