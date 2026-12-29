@@ -15,6 +15,7 @@ O desenvolvimento do relatório foi realizado no Power BI Desktop. A interface p
 	\centering
 	\caption{Tela da aplicação Power BI exibindo um relatório em branco.}
 	\includegraphics[width=1\linewidth]{figuras/Relatorio_em_Branco.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-relatorio-vazio}
 \end{figure}
 
@@ -24,6 +25,7 @@ Para iniciar a preparação dos dados, foi utilizado o comando \textit{Transform
 	\centering
 	\caption{Localização da opção \textit{Transformar Dados} na faixa superior do Power BI.}
 	\includegraphics[width=1\linewidth]{figuras/Barra_Superior.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-barra-superior}
 \end{figure}
 
@@ -31,6 +33,7 @@ Para iniciar a preparação dos dados, foi utilizado o comando \textit{Transform
 	\centering
 	\caption{Editor do Power Query sem consultas carregadas.}
 	\includegraphics[width=1\linewidth]{figuras/Tela_Transformacao_Dados_vazio.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-editor-vazio}
 \end{figure}
 
@@ -42,6 +45,7 @@ Neste trabalho, a consulta foi criada a partir da opção de consulta em branco,
 	\centering
 	\caption{Seleção da opção de consulta em branco.}
 	\includegraphics[width=1\linewidth]{figuras/Selecao_Fonte.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-fonte}
 \end{figure}
 
@@ -49,6 +53,7 @@ Neste trabalho, a consulta foi criada a partir da opção de consulta em branco,
 	\centering
 	\caption{Acesso ao Editor Avançado do Power Query.}
 	\includegraphics[width=1\linewidth]{figuras/Editor_Avancado_Acesso.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-editor-acesso}
 \end{figure}
 
@@ -58,6 +63,7 @@ Neste trabalho, a consulta foi criada a partir da opção de consulta em branco,
 	\centering
 	\caption{Editor Avançado com a estrutura inicial de uma consulta.}
 	\includegraphics[width=1\linewidth]{figuras/Editor_Avancado.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-editor}
 \end{figure}
 
@@ -197,10 +203,10 @@ Depois da expansão, são realizadas correções para padronizar os nomes dos de
 
 %Também foi necessário tratar o conteúdo textual do campo de requisição, como detalhado no Código~\ref{cod:Tratamento}. Parte dos registros continha rótulos e trechos de texto que não agregavam informação à análise e dificultavam a leitura das descrições. Para separar o conteúdo relevante, foram utilizadas funções de manipulação de texto, como \texttt{Text.PositionOf}, que localiza a posição de um caractere ou trecho, e \texttt{Text.Middle}, que extrai uma parte do texto a partir de uma posição determinada. Após a extração, \texttt{Table.ReplaceValue} remove o rótulo textual indesejado e \texttt{Table.RemoveColumns} exclui a coluna auxiliar criada durante o processamento.\\
 
-\textcolor{red}{(Alterei os tempos verbais para o presente, por entender que o conteúdo continua passando por esse tratamento em novos relatórios gerados. É isso mesmo? Se não, só comentar esse parágrafo e voltar ao comentado acima no fonte.)} \textcolor{blue}{(É isso, esse tratamento é feito em todos os relatórios que são gerados para esta ferramenta.)}
+
 Também é necessário tratar o conteúdo textual do campo de requisição, como detalhado no Código~\ref{cod:Tratamento}. Parte dos registros contém rótulos e trechos de texto que não agregam informação à análise e dificultam a leitura das descrições. 
 
-Para separar o conteúdo relevante, são utilizadas funções de manipulação de texto, como \texttt{Text.PositionOf}, que localiza a posição de um caractere ou trecho, e \texttt{Text.Middle}, que extrai uma parte do texto a partir de uma posição determinada. Após a extração, \texttt{Table.ReplaceValue} remove o rótulo textual indesejado e \texttt{Table.RemoveColumns} exclui a coluna auxiliar criada durante o processamento.\\
+Para separar o conteúdo relevante, são utilizadas funções de manipulação de texto, como \texttt{Text.PositionOf}, que localiza a posição de um caractere ou trecho, e \texttt{Text.Middle}, que extrai uma parte do texto a partir de uma posição determinada. Após a extração,\linebreak \texttt{Table.ReplaceValue} remove o rótulo textual indesejado e \texttt{Table.RemoveColumns} exclui a coluna auxiliar criada durante o processamento.\\
 
 
 
@@ -251,6 +257,7 @@ A Figura~\ref{fig:implementacao-transformacao} apresenta o editor do Power Query
 	\centering
 	\caption{Consulta no Editor do Power Query durante a transformação dos dados.}
 	\includegraphics[width=1\linewidth]{figuras/Tela_Transformacao_Dados.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-transformacao}
 \end{figure}
 
@@ -278,6 +285,7 @@ A configuração foi realizada na visão de modelo do Power BI, que apresenta as
 	\centering
 	\caption{Visão de modelo do Power BI com as tabelas e seus relacionamentos.}
 	\includegraphics[width=1\linewidth]{figuras/Tela_Visao_Modelo.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-modelo}
 \end{figure}
 
@@ -314,7 +322,7 @@ A função \texttt{CALENDAR} gera uma tabela com uma linha para cada data do int
 \subsection{Quantidade de chamados abertos em uma data}
 
 
-Para acompanhar a quantidade de chamados que permanecem abertos em cada dia, é criada a medida \texttt{OpenTickets}. Conforme demonstrado no Código~\ref{cod:OpenTickets}, seu cálculo considera como abertos os chamados cujas datas de criação sejam anteriores ou iguais à data analisada e cujas datas de conclusão estejam vazias ou sejam posteriores ou iguais à data analisada. \textcolor{red}{(Estava tudo no singular, como se todos os chamados tivessem a mesma data de criação e de conclusão. Conferir se a correção está correta.)} \textcolor{blue}{(Está certo, realmente dava uma bagunçada como estava antes.)}
+Para acompanhar a quantidade de chamados que permanecem abertos em cada dia, é criada a medida \texttt{OpenTickets}. Conforme demonstrado no Código~\ref{cod:OpenTickets}, seu cálculo considera como abertos os chamados cujas datas de criação sejam anteriores ou iguais à data analisada e cujas datas de conclusão estejam vazias ou sejam posteriores ou iguais à data analisada. \\
 
 \begin{lstlisting}[caption={Medida \texttt{OpenTickets}.}, label = {cod:OpenTickets}]
 	OpenTickets =
@@ -398,6 +406,7 @@ Além da seleção dos tipos de gráficos, foram configuradas as interações en
 	\centering
 	\caption{Comando \textit{Editar interações} na faixa superior do Power BI.}
 	\includegraphics[width=1\linewidth]{figuras/Editar_interacoes_botao.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-editar-interacoes-botao}
 \end{figure}
 
@@ -405,6 +414,7 @@ Além da seleção dos tipos de gráficos, foram configuradas as interações en
 	\centering
 	\caption{Opções de interação exibidas nos elementos visuais.}
 	\includegraphics[width=1\linewidth]{figuras/Editar_interacoes.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-editar-interacoes}
 \end{figure}
 
@@ -421,6 +431,7 @@ A página \textit{Estatísticas Gerais} apresenta um panorama dos chamados regis
 	\centering
 	\caption{Página \textit{Estatísticas Gerais} do relatório.}
 	\includegraphics[width=1\linewidth]{figuras/Estatisticas_Gerais.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-estatisticas-gerais}
 \end{figure}
 
@@ -440,6 +451,7 @@ A página \textit{Chamados Ativos} foi concebida para apoiar o acompanhamento op
 	\centering
 	\caption{Página \textit{Chamados Ativos} do relatório.}
 	\includegraphics[width=1\linewidth]{figuras/Chamados_Ativos.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-chamados-ativos}
 \end{figure}
 
@@ -451,6 +463,7 @@ A tabela de chamados apresenta informações operacionais, como identificador, d
 	\centering
 	\caption{Filtros aplicados à tabela de chamados ativos.}
 	\includegraphics[width=1\linewidth]{figuras/Filtros_Tabela.png}
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-filtros-tabela}
 \end{figure}
 
@@ -466,7 +479,8 @@ A terceira página permite acompanhar a quantidade de chamados que permanecem ab
 \begin{figure}[!ht]
 	\centering
 	\caption{Página \textit{Evolução dos Chamados Abertos por Departamento}.}
-	\includegraphics[width=1\linewidth]{figuras/Evolucao_Chamados_Abertos_Departamento.png}
+	\includegraphics[width=1\linewidth]{figuras/Evolucao_Chamados_Abertos_Departamento.png} 
+	\legend{\textit{Fonte}: o autor.}
 	\label{fig:implementacao-evolucao-departamento}
 \end{figure}
 
