@@ -8,40 +8,40 @@
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
-\contentsline {chapter}{\chapternumberline {\textnormal {1}}\MakeTextUppercase []{Introdução}}{14}{chapter.1}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {1}.1}}A EDF}{15}{section.1.1}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {1}.1}.1}}A EDF no Brasil}{16}{subsection.1.1.1}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {1}.1}.2}}Missão da EDF}{16}{subsection.1.1.2}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {1}.2}}Sobre o estágio de TI}{16}{section.1.2}%
+\contentsline {chapter}{\chapternumberline {\textnormal {1}}\MakeTextUppercase []{Introdução}}{13}{chapter.1}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {1}.1}}A EDF}{14}{section.1.1}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {1}.1}.1}}A EDF no Brasil}{15}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {1}.1}.2}}Missão da EDF}{15}{subsection.1.1.2}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {1}.2}}Sobre o estágio de TI}{15}{section.1.2}%
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
-\contentsline {chapter}{\chapternumberline {\textnormal {2}}\MakeTextUppercase []{Metodologias e Tecnologias Utilizadas}}{18}{chapter.2}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {2}.1}}Tratamento de dados}{18}{section.2.1}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.1}.1}}Pipeline ETL}{18}{subsection.2.1.1}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.1}.2}}Pipeline ELT}{19}{subsection.2.1.2}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.1}.3}}ELT vs. ETL}{19}{subsection.2.1.3}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {2}.2}}Tecnologias empregadas}{19}{section.2.2}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.2}.1}}TOPdesk}{19}{subsection.2.2.1}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.2}.2}}Power BI}{20}{subsection.2.2.2}%
-\contentsline {subsubsection}{\numberline {\textnormal {\textnormal {\textnormal {\textnormal {2}.2}.2}.1}}Script M}{20}{subsubsection.2.2.2.1}%
-\contentsline {subsubsection}{\numberline {\textnormal {\textnormal {\textnormal {\textnormal {2}.2}.2}.2}}DAX}{21}{subsubsection.2.2.2.2}%
+\contentsline {chapter}{\chapternumberline {\textnormal {2}}\MakeTextUppercase []{Metodologias e Tecnologias Utilizadas}}{17}{chapter.2}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {2}.1}}Tratamento de dados}{17}{section.2.1}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.1}.1}}Pipeline ETL}{17}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.1}.2}}Pipeline ELT}{18}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.1}.3}}ELT vs. ETL}{18}{subsection.2.1.3}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {2}.2}}Tecnologias empregadas}{18}{section.2.2}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.2}.1}}TOPdesk}{18}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {2}.2}.2}}Power BI}{19}{subsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {\textnormal {\textnormal {\textnormal {\textnormal {2}.2}.2}.1}}Script M}{19}{subsubsection.2.2.2.1}%
+\contentsline {subsubsection}{\numberline {\textnormal {\textnormal {\textnormal {\textnormal {2}.2}.2}.2}}DAX}{20}{subsubsection.2.2.2.2}%
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
-\contentsline {chapter}{\chapternumberline {\textnormal {3}}\MakeTextUppercase []{Implementação}}{22}{chapter.3}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.1}}Preparação do ambiente de trabalho}{22}{section.3.1}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.2}}Extração dos dados}{25}{section.3.2}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.3}}Transformação e limpeza dos dados}{27}{section.3.3}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.4}}Carregamento dos dados}{31}{section.3.4}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.5}}Modelagem e relacionamento entre tabelas}{31}{section.3.5}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.6}}Cálculos e métricas analíticas com DAX}{32}{section.3.6}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.1}}Tabela de datas}{32}{subsection.3.6.1}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.2}}Quantidade de chamados abertos em uma data}{33}{subsection.3.6.2}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.3}}Duração dos chamados e classificação em faixas}{34}{subsection.3.6.3}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.7}}Construção das visualizações e organização do relatório}{35}{section.3.7}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.1}}Página 1: Estatísticas Gerais}{36}{subsection.3.7.1}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.2}}Página 2: Chamados Ativos}{37}{subsection.3.7.2}%
-\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.3}}Página 3: Evolução dos Chamados Abertos por Departamento}{39}{subsection.3.7.3}%
-\contentsline {section}{\numberline {\textnormal {\textnormal {3}.8}}Disponibilização do relatório}{40}{section.3.8}%
+\contentsline {chapter}{\chapternumberline {\textnormal {3}}\MakeTextUppercase []{Implementação}}{21}{chapter.3}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.1}}Preparação do ambiente de trabalho}{21}{section.3.1}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.2}}Extração dos dados}{22}{section.3.2}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.3}}Transformação e limpeza dos dados}{25}{section.3.3}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.4}}Carregamento dos dados}{30}{section.3.4}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.5}}Modelagem e relacionamento entre tabelas}{30}{section.3.5}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.6}}Cálculos e métricas analíticas com DAX}{31}{section.3.6}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.1}}Tabela de datas}{31}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.2}}Quantidade de chamados abertos em uma data}{32}{subsection.3.6.2}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.6}.3}}Duração dos chamados e classificação em faixas}{32}{subsection.3.6.3}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.7}}Construção das visualizações e organização do relatório}{34}{section.3.7}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.1}}Página 1: Estatísticas Gerais}{34}{subsection.3.7.1}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.2}}Página 2: Chamados Ativos}{36}{subsection.3.7.2}%
+\contentsline {subsection}{\numberline {\textnormal {\textnormal {\textnormal {3}.7}.3}}Página 3: Evolução dos Chamados Abertos por Departamento}{37}{subsection.3.7.3}%
+\contentsline {section}{\numberline {\textnormal {\textnormal {3}.8}}Disponibilização do relatório}{38}{section.3.8}%
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
-\contentsline {chapter}{\chapternumberline {\textnormal {4}}\MakeTextUppercase []{Conclusão}}{41}{chapter.4}%
+\contentsline {chapter}{\chapternumberline {\textnormal {4}}\MakeTextUppercase []{Conclusão}}{40}{chapter.4}%
 \vspace {\cftbeforechapterskip }
 \setlength {\cftchapterindent }{\cftlastnumwidth } \setlength {\cftchapternumwidth }{2em}
-\contentsline {chapter}{\MakeTextUppercase []{Refer\^encias}}{43}{section*.35}%
+\contentsline {chapter}{\MakeTextUppercase []{Refer\^encias}}{42}{section*.34}%
